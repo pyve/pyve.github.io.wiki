@@ -34,15 +34,16 @@ Hay que definir los contenidos y
 * ¿Qué es Python?
   * Recursos Recomendados
   * Artículos
+* Comunidad
+  * Actividades
+    * Calendario
+    * Eventos
+    * Hangouts
+  * Pythonistas Venezolanos
 * Fundación
   * Objetivos
   * Planes
   * Informes
-* Actividades
-  * Calendario
-  * Eventos
-  * Hangouts
-* Pythonistas Venezolanos
 * Blog
 * Contacto
 
