@@ -14,17 +14,17 @@
 | #93 | satanas | [Redefinir los enlaces del header](https://github.com/pyve/pyve.github.io/issues/93) |
 | #94 | jgomo3 | [No se muestra en el favicon icon \[generator\]](https://github.com/pyve/pyve.github.io/issues/93) |
 | #95 | jgomo3 | [Ubicar las páginas autónomas en otro sitio \[generator\]](https://github.com/pyve/pyve.github.io/issues/95) |
-| #96 | | |
-| #105 | | |
-| #107 | | |
-| #108 | | |
-| #109 | | |
-| #110 | | |
-| #111 | | |
-| #114 | | |
-| #115 | | |
-| #120 | | |
-| #121 | | |
+| #96 | nhomar | [\[MEJORA\] Deberíamos tener un banner de Fork Me on github en el header.](https://github.com/pyve/pyve.github.io/issues/96) |
+| #105 | jackboot7 | [Falta archivo CONTRIBUTING.md](https://github.com/pyve/pyve.github.io/issues/105) |
+| #107 | satanas | [Usar python.org como modelo para los estilos](https://github.com/pyve/pyve.github.io/issues/107) |
+| #108 | satanas | [Propuestas de logos para PyVe](https://github.com/pyve/pyve.github.io/issues/108) |
+| #109 | satanas | [Corregir link de recursos en el index](https://github.com/pyve/pyve.github.io/issues/109) |
+| #110 | satanas | [Corregir instrucciones del README](https://github.com/pyve/pyve.github.io/issues/110) |
+| #111 | | [Agregar instrucciones para crear contenido estático](https://github.com/pyve/pyve.github.io/issues/111)|
+| #114 | nhomar | [\[LINK\] El enlace "Python" no debería apuntar al link de la Fundación](https://github.com/pyve/pyve.github.io/issues/114) |
+| #115 | satanas | [Terminar links del index](https://github.com/pyve/pyve.github.io/issues/115) |
+| #120 | iferminm | [Links a aplicaciones externas abren en la misma pestaña](https://github.com/pyve/pyve.github.io/issues/120) |
+| #121 | X3MBoy | [Enlaces a python](https://github.com/pyve/pyve.github.io/issues/121) |
 
 ## PR
 
