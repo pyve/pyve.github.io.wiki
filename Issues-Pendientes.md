@@ -1,5 +1,5 @@
-| Issue | Dueño | Nombre |
-|-------|-------|--------|
+| Issue | Dueño | Nombre |Prioridad|
+|-------|-------|--------|---------|
 | #53 | hernanramirez | [Hacer página del Blog](https://github.com/pyve/pyve.github.io/issues/53) |
 | #54 | hernanramirez | [Agregar nota e imagen sobre licencia del contenido del sitio en el pie de página](https://github.com/pyve/pyve.github.io/issues/54) |
 | #59 | nhomar | [\[IMP\] Activa travis para probar que todos los enlaces funcionan.](https://github.com/pyve/pyve.github.io/issues/59) |
