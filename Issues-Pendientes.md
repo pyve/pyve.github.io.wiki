@@ -26,3 +26,8 @@
 | #120 | | |
 | #121 | | |
 
+## PR
+
+| PR | Dueño | Nombre |
+|----|-------|--------|
+| #129 | jgomo3 | [Especifica mejor la ubicación de las actividades. Reagenda a Rafael](https://github.com/pyve/pyve.github.io/pull/129) |
