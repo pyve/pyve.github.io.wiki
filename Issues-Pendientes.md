@@ -15,8 +15,14 @@
 | #94 | jgomo3 | [No se muestra en el favicon icon \[generator\]](https://github.com/pyve/pyve.github.io/issues/93) |
 | #95 | jgomo3 | [Ubicar las páginas autónomas en otro sitio \[generator\]](https://github.com/pyve/pyve.github.io/issues/95) |
 | #96 | | |
-| #96 | | |
-| #96 | | |
-| #96 | | |
-
+| #105 | | |
+| #107 | | |
+| #108 | | |
+| #109 | | |
+| #110 | | |
+| #111 | | |
+| #114 | | |
+| #115 | | |
+| #120 | | |
+| #121 | | |
 
