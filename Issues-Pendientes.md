@@ -8,7 +8,7 @@
 | #67 | satanas | [Hacer el sitio totalmente flexible a las distintas resoluciones (responsive)](https://github.com/pyve/pyve.github.io/issues/67) |
 | #74 | satanas | [Crear página para eventos](https://github.com/pyve/pyve.github.io/issues/74) |
 | #76 | satanas | [Crear página para ofertas laborales](https://github.com/pyve/pyve.github.io/issues/76) |
-| #81 | hernanramirez | [Configurar CNAME al dominio python.org.ve](https://github.com/pyve/pyve.github.io/issues/76) |
+| #81 | hernanramirez | [Configurar CNAME al dominio python.org.ve](https://github.com/pyve/pyve.github.io/issues/81) |
 | #86 | nhomar | [Reorganizar directorios en éste proyecto.](https://github.com/pyve/pyve.github.io/issues/86) |
 | #91 | nhomar | [\[IMP\] Eliminar en lo posible dependencias de terceros éstas deberían salir del generator o de algún cdn.](https://github.com/pyve/pyve.github.io/issues/91) |
 | #93 | satanas | [Redefinir los enlaces del header](https://github.com/pyve/pyve.github.io/issues/93) |
