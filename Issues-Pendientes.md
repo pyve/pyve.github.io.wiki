@@ -12,7 +12,7 @@
 | #86 | nhomar | [Reorganizar directorios en éste proyecto.](https://github.com/pyve/pyve.github.io/issues/86) |
 | #91 | nhomar | [\[IMP\] Eliminar en lo posible dependencias de terceros éstas deberían salir del generator o de algún cdn.](https://github.com/pyve/pyve.github.io/issues/91) |
 | #93 | satanas | [Redefinir los enlaces del header](https://github.com/pyve/pyve.github.io/issues/93) |
-| #94 | jgomo3 | [No se muestra en el favicon icon \[generator\]](https://github.com/pyve/pyve.github.io/issues/93) |
+| #94 | jgomo3 | [No se muestra en el favicon icon \[generator\]](https://github.com/pyve/pyve.github.io/issues/94) |
 | #95 | jgomo3 | [Ubicar las páginas autónomas en otro sitio \[generator\]](https://github.com/pyve/pyve.github.io/issues/95) |
 | #96 | nhomar | [\[MEJORA\] Deberíamos tener un banner de Fork Me on github en el header.](https://github.com/pyve/pyve.github.io/issues/96) |
 | #105 | jackboot7 | [Falta archivo CONTRIBUTING.md](https://github.com/pyve/pyve.github.io/issues/105) |
